@@ -1,0 +1,34 @@
+# Dependências
+node_modules/
+
+# Segredos e configuração local (a chave da API fica em server/.env)
+.env
+.env.*
+!.env.example
+
+# Banco de dados local do servidor
+server/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Expo / build
+.expo/
+dist/
+web-build/
+/meu-app-jogos/ios
+/meu-app-jogos/android
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# Configurações locais de editor/ferramentas
+.claude/settings.local.json
+*.log
+.DS_Store
